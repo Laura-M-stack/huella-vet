@@ -13,7 +13,7 @@ export function isValidISO(value: string): boolean {
 
 function toUTC(iso: string): Date {
   const m = ISO_RE.exec(iso);
-  if (!m) throw new Error(`Fecha invalida: ${iso}`);
+  if (!m) throw new Error(`Fecha inválida: ${iso}`);
   return new Date(Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3])));
 }
 

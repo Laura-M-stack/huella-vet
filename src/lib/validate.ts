@@ -23,7 +23,7 @@ function pesoMaximo(especie: Especie): number {
 /** Mensaje de error, o null si los datos se pueden guardar. */
 export function validarPaciente(d: DatosPaciente, hoy: string): string | null {
   if (d.nombre.trim().length < 2) return 'Escribí el nombre de la mascota.';
-  if (d.raza.trim().length < 2) return 'Escribí la raza (o "Mestizo").';
+  if (d.raza.trim().length < 2) return 'Escribí la raza (o «Mestizo»).';
   if (!isValidISO(d.nacimiento)) return 'Elegí la fecha de nacimiento.';
   const dias = diffDays(d.nacimiento, hoy);
   if (dias < 0) return 'La fecha de nacimiento no puede ser futura.';
@@ -37,7 +37,7 @@ export function validarPaciente(d: DatosPaciente, hoy: string): string | null {
 
 export function validarConsulta(motivo: string, diagnostico: string, importe: number): string | null {
   if (motivo.trim().length < 3) return 'Escribí el motivo de la consulta.';
-  if (diagnostico.trim().length < 3) return 'Escribí el diagnóstico o "Sin hallazgos".';
+  if (diagnostico.trim().length < 3) return 'Escribí el diagnóstico o «Sin hallazgos».';
   if (!Number.isFinite(importe) || importe < 0) return 'El importe no puede ser negativo.';
   if (importe > 5_000_000) return 'El importe es demasiado alto.';
   return null;

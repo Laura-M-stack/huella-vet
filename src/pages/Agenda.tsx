@@ -158,7 +158,7 @@ export function Agenda() {
 
       {turnos.length === 0 ? (
         <EmptyState titulo="No hay turnos para este día">
-          {weekday(fecha) === 0 ? 'La clínica está cerrada los domingos.' : 'Cargá uno con el botón "Nuevo turno".'}
+          {weekday(fecha) === 0 ? 'La clínica está cerrada los domingos.' : 'Cargá uno con el botón «Nuevo turno».'}
         </EmptyState>
       ) : (
         <div className="card card--flush">
